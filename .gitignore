@@ -1,0 +1,26 @@
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+secrets/
+private/
+# Raw evidence and large captures: never commit without explicit review
+raw-evidence/
+artifacts/private/
+*.eml
+*.msg
+*.pcap
+*.pcapng
+*.ova
+*.vmdk
+*.qcow2
+# Local tooling
+__pycache__/
+.venv/
+.DS_Store
